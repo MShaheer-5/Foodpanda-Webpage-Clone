@@ -4,6 +4,7 @@
   margin: 0%;
   padding: 0%;
   font-family: "Poppins";
+  color: #2e3138;
 }
 
 .navbar {
@@ -47,7 +48,8 @@ body {
 }
 
 .signup-btn {
-  background-color: #c21760;
+  background-color: rgb(226, 27, 112);
+  color: white;
   border: none;
   border-radius: 5px;
   padding: 10px;
@@ -110,6 +112,7 @@ body {
   border-style: solid;
   border-width: 0.5px;
   overflow-y: scroll;
+  flex-shrink: 0;
 }
 
 .filter-group {
@@ -148,6 +151,13 @@ body {
   justify-content: space-between;
   border-radius: 20px;
 }
+.banner-btn {
+  background-color: rgb(226, 27, 112);
+  border: none;
+  border-radius: 5px;
+  padding: 5px 15px;
+  color: white;
+}
 .banner > img {
   width: 200px;
   height: auto;
@@ -176,4 +186,26 @@ body {
 }
 .main-container {
   margin: 10px;
+}
+.cuisine-list {
+  list-style-type: none;
+  gap: 20px;
+  display: flex;
+}
+.cuisine-list-item {
+  border-radius: 10px;
+}
+.cuisine-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 10px;
+}
+.list-cuisine-name {
+  text-align: center;
+  color: rgb(226, 27, 112);
+  font-size: 15px;
+}
+.daily-deals > img {
+  width: 280px;
+  height: 128px;
 }
